@@ -1,6 +1,6 @@
 # TrustBlocks wiki
 
-* ## Biff 
+* ## [Biff](Biff) 
    
 * ## Accord
 * ## Fluree
